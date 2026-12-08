@@ -88,7 +88,8 @@ texture = ExtResource("3_6eniw")
 2:5/0 = 0
 
 [sub_resource type="TileSet" id="TileSet_cduxy"]
-physics_layer_0/collision_layer = 1
+physics_layer_0/collision_layer = 3
+physics_layer_0/collision_mask = 3
 sources/0 = SubResource("TileSetAtlasSource_crl8b")
 sources/1 = SubResource("TileSetAtlasSource_qjqsl")
 sources/2 = SubResource("TileSetAtlasSource_v4lha")
@@ -210,7 +211,7 @@ tile_map_data = PackedByteArray("AAACAAcAAAACAAIAAAAMAAUAAAAAAAoAAAAOAAAAAAAGAAI
 tile_set = SubResource("TileSet_l3box")
 
 [node name="Player" parent="." unique_id=312991721 instance=ExtResource("3_ykxpg")]
-position = Vector2(122, 622)
+position = Vector2(381, 621)
 
 [node name="Enemies" type="Node2D" parent="." unique_id=1204965354]
 

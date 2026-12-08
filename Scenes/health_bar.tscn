@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://d3ly6e6x0toho"]
 
 [ext_resource type="Texture2D" uid="uid://b80hftn1y76ko" path="res://Assets/Images/UI/LifeBarMiniUnder.png" id="1_m34ix"]
-[ext_resource type="Script" uid="uid://drtljdoy7mu3w" path="res://Scrpits/health_bar.gd" id="1_qay8w"]
+[ext_resource type="Script" uid="uid://drtljdoy7mu3w" path="res://Scripts/health_bar.gd" id="1_qay8w"]
 [ext_resource type="Texture2D" uid="uid://bhglhsrrgebki" path="res://Assets/Images/UI/LifeBarMiniProgress.png" id="2_qay8w"]
 
 [node name="Health Bar" type="Node2D" unique_id=172884616]

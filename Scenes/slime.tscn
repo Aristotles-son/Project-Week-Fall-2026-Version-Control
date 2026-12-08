@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://dg4n7tp4d7q1y"]
 
 [ext_resource type="Texture2D" uid="uid://dsou7lsgmx7x8" path="res://Assets/Images/Enemies/Slime_Green.png" id="1_jokqx"]
-[ext_resource type="Script" uid="uid://ihi0phmc1qet" path="res://Scrpits/slime.gd" id="1_swwnm"]
+[ext_resource type="Script" uid="uid://ihi0phmc1qet" path="res://Scripts/slime.gd" id="1_swwnm"]
 [ext_resource type="AudioStream" uid="uid://dsm5fn7xukxbx" path="res://Assets/Audio/Slime_Attack.mp3" id="3_aiwxb"]
 [ext_resource type="PackedScene" uid="uid://d3ly6e6x0toho" path="res://Scenes/health_bar.tscn" id="4_paq7w"]
 

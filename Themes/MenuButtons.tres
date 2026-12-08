@@ -1,0 +1,52 @@
+[gd_resource type="Theme" format=3 uid="uid://caipmeh21ombb"]
+
+[ext_resource type="FontFile" uid="uid://due41goqlef52" path="res://Themes/Fonts/Tokyo Matcha.otf" id="1_32pke"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_qvufr"]
+bg_color = Color(0.6, 0.6, 0.6, 0)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_k235i"]
+bg_color = Color(0.6, 0.6, 0.6, 0)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_hb45e"]
+bg_color = Color(0.6, 0.6, 0.6, 0)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_jkvnk"]
+bg_color = Color(0.6, 0.6, 0.6, 0)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_w27op"]
+bg_color = Color(0.6, 0.6, 0.6, 0)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_yb3vq"]
+bg_color = Color(0.6, 0.6, 0.6, 0)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_uw3ah"]
+bg_color = Color(0.6, 0.6, 0.6, 0)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_32pke"]
+bg_color = Color(0.6509804, 0.6509804, 0.6509804, 0)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_ua4px"]
+bg_color = Color(0.6, 0.6, 0.6, 0)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_lpc0u"]
+bg_color = Color(0.6, 0.6, 0.6, 0)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_80bqx"]
+bg_color = Color(0.6, 0.6, 0.6, 0)
+
+[resource]
+default_font = ExtResource("1_32pke")
+default_font_size = 0
+Button/colors/font_color = Color(1, 1, 1, 1)
+Button/styles/disabled = SubResource("StyleBoxFlat_qvufr")
+Button/styles/disabled_mirrored = SubResource("StyleBoxFlat_k235i")
+Button/styles/focus = SubResource("StyleBoxFlat_hb45e")
+Button/styles/hover = SubResource("StyleBoxFlat_jkvnk")
+Button/styles/hover_mirrored = SubResource("StyleBoxFlat_w27op")
+Button/styles/hover_pressed = SubResource("StyleBoxFlat_yb3vq")
+Button/styles/hover_pressed_mirrored = SubResource("StyleBoxFlat_uw3ah")
+Button/styles/normal = SubResource("StyleBoxFlat_32pke")
+Button/styles/normal_mirrored = SubResource("StyleBoxFlat_ua4px")
+Button/styles/pressed = SubResource("StyleBoxFlat_lpc0u")
+Button/styles/pressed_mirrored = SubResource("StyleBoxFlat_80bqx")

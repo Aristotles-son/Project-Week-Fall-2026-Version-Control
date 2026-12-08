@@ -1,0 +1,4 @@
+[gd_resource type="Theme" format=3 uid="uid://dft6sslqo4qos"]
+
+[resource]
+GridContainer/constants/v_separation = 32

@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://c6war7a5bmk4p"]
 
 [ext_resource type="Texture2D" uid="uid://c6jd3ftdk66bx" path="res://Assets/Images/Items/IconHeart.png" id="1_01648"]
-[ext_resource type="Script" uid="uid://chrocrvqam6dt" path="res://Scrpits/health_pickup.gd" id="1_awyve"]
+[ext_resource type="Script" uid="uid://chrocrvqam6dt" path="res://Scripts/health_pickup.gd" id="1_awyve"]
 [ext_resource type="AudioStream" uid="uid://i7t3nwo3rve5" path="res://Assets/Audio/Player_Heal.wav" id="3_xl6eh"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_awyve"]

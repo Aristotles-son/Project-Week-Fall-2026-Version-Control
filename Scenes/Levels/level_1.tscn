@@ -6,10 +6,10 @@
 [node name="LevelRoot" unique_id=1642260232 instance=ExtResource("1_tlcug")]
 
 [node name="Player" parent="." index="2" unique_id=312991721]
-position = Vector2(105, 622)
+position = Vector2(66, 608)
 
 [node name="Slime3" parent="Enemies" parent_id_path=PackedInt32Array(1204965354) index="1" unique_id=1409461039 instance=ExtResource("2_4dpyx")]
 position = Vector2(1702, 1309)
 
 [node name="Slime2" parent="Enemies" parent_id_path=PackedInt32Array(1204965354) index="2" unique_id=596024348]
-position = Vector2(575, 448)
+position = Vector2(565, 371)

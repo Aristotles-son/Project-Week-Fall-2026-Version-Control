@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://01k6no3is3nm"]
 
-[ext_resource type="Script" uid="uid://cahrd3p0e0b5c" path="res://Scrpits/hud.gd" id="1_e0onf"]
+[ext_resource type="Script" uid="uid://cahrd3p0e0b5c" path="res://Scripts/hud.gd" id="1_e0onf"]
 [ext_resource type="Texture2D" uid="uid://buru6ko5kdrld" path="res://Assets/Images/UI/Heart_Full.png" id="2_fccik"]
 
 [node name="HUD" type="CanvasLayer" unique_id=369680277]

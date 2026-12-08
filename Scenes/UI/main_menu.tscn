@@ -1,6 +1,47 @@
 [gd_scene format=3 uid="uid://dfowvwlgo5ev8"]
 
-[ext_resource type="Script" uid="uid://bgfbpuo5pt3k" path="res://Scrpits/main_menu.gd" id="1_5wsvm"]
+[ext_resource type="Script" uid="uid://bgfbpuo5pt3k" path="res://Scripts/main_menu.gd" id="1_5wsvm"]
+[ext_resource type="Theme" uid="uid://caipmeh21ombb" path="res://Themes/MenuButtons.tres" id="2_i2xx2"]
+[ext_resource type="Theme" uid="uid://bdo0qgy5wnnqu" path="res://Themes/MenuMargins.tres" id="2_u7lva"]
+[ext_resource type="Theme" uid="uid://dft6sslqo4qos" path="res://Themes/MenuContainter.tres" id="3_mrfpk"]
+[ext_resource type="Script" uid="uid://bqqnmmqp4b68h" path="res://Scripts/button_hover.gd" id="5_mrfpk"]
+
+[sub_resource type="GDScript" id="GDScript_mrfpk"]
+script/source = "extends Label
+
+@export var hover_scale: Vector2 = Vector2(1.1, 1.1)
+@export var animation_duration: float = 0.15
+
+var active_tween: Tween
+
+func _ready() -> void:
+	# Center the pivot so scaling happens from the middle
+	# Using call_deferred ensures the button's final size is calculated first
+	_update_pivot.call_deferred()
+	resized.connect(_update_pivot)
+	
+	# Connect hover signals
+	mouse_entered.connect(_on_mouse_entered)
+	mouse_exited.connect(_on_mouse_exited)
+
+func _update_pivot() -> void:
+	pivot_offset = size / 2.0
+
+func _on_mouse_entered() -> void:
+	_animate_scale(hover_scale)
+
+func _on_mouse_exited() -> void:
+	_animate_scale(Vector2.ONE)
+
+func _animate_scale(target_scale: Vector2) -> void:
+	# Kill any running tween to prevent conflicts if the mouse moves quickly
+	if active_tween and active_tween.is_valid():
+		active_tween.kill()
+		
+	active_tween = create_tween()
+	active_tween.set_trans(Tween.TRANS_BACK).set_ease(Tween.EASE_OUT)
+	active_tween.tween_property(self, \"scale\", target_scale, animation_duration)
+"
 
 [node name="Main Menu" type="Control" unique_id=104243385]
 layout_mode = 3
@@ -11,23 +52,44 @@ grow_horizontal = 2
 grow_vertical = 2
 script = ExtResource("1_5wsvm")
 
-[node name="GridContainer" type="GridContainer" parent="." unique_id=107930873]
+[node name="ColorRect" type="ColorRect" parent="." unique_id=132969989]
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
+color = Color(0.78512776, 0.44185993, 0.19950455, 1)
 
-[node name="Label" type="Label" parent="GridContainer" unique_id=1455654793]
+[node name="MarginContainer" type="MarginContainer" parent="." unique_id=677015749]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme = ExtResource("2_u7lva")
+
+[node name="GridContainer" type="GridContainer" parent="MarginContainer" unique_id=107930873]
+layout_mode = 2
+size_flags_vertical = 4
+theme = ExtResource("3_mrfpk")
+
+[node name="Label" type="Label" parent="MarginContainer/GridContainer" unique_id=1455654793]
 layout_mode = 2
 size_flags_horizontal = 6
+theme = ExtResource("2_i2xx2")
 theme_override_font_sizes/font_size = 177
 text = "MENU"
+script = SubResource("GDScript_mrfpk")
 
-[node name="Button" type="Button" parent="GridContainer" unique_id=1251102957]
+[node name="Button" type="Button" parent="MarginContainer/GridContainer" unique_id=1251102957]
 layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+theme = ExtResource("2_i2xx2")
 theme_override_font_sizes/font_size = 68
 text = "Play"
+script = ExtResource("5_mrfpk")
 
-[connection signal="pressed" from="GridContainer/Button" to="." method="_on_button_pressed"]
+[connection signal="pressed" from="MarginContainer/GridContainer/Button" to="." method="_on_button_pressed"]
