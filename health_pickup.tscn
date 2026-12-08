@@ -1,0 +1,23 @@
+[gd_scene format=3 uid="uid://c6war7a5bmk4p"]
+
+[ext_resource type="Texture2D" uid="uid://c6jd3ftdk66bx" path="res://Assets/Images/Items/IconHeart.png" id="1_01648"]
+[ext_resource type="Script" uid="uid://chrocrvqam6dt" path="res://Scrpits/health_pickup.gd" id="1_awyve"]
+[ext_resource type="AudioStream" uid="uid://i7t3nwo3rve5" path="res://Assets/Audio/Player_Heal.wav" id="3_xl6eh"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_awyve"]
+size = Vector2(14, 12)
+
+[node name="Health Pickup" type="Area2D" unique_id=897711573]
+scale = Vector2(3, 3)
+script = ExtResource("1_awyve")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1210698413]
+texture = ExtResource("1_01648")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1149079592]
+shape = SubResource("RectangleShape2D_awyve")
+
+[node name="heal_sound" type="AudioStreamPlayer2D" parent="." unique_id=1699328729]
+stream = ExtResource("3_xl6eh")
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]
