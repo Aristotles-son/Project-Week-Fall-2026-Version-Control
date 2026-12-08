@@ -11,7 +11,7 @@ config_version=5
 [application]
 
 config/name="Project week fall 2026"
-run/main_scene="uid://155xx7s6y6ta"
+run/main_scene="uid://dfowvwlgo5ev8"
 config/features=PackedStringArray("4.7", "Mobile")
 config/icon="res://icon.svg"
 
