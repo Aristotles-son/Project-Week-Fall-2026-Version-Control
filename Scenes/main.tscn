@@ -3,7 +3,6 @@
 [ext_resource type="Script" uid="uid://cd2hndimwqqn2" path="res://Scripts/main.gd" id="1_bo1nx"]
 [ext_resource type="PackedScene" uid="uid://bf5q7ljc76nmy" path="res://Scenes/Levels/Base_Level.tscn" id="3_8gbba"]
 [ext_resource type="PackedScene" uid="uid://01k6no3is3nm" path="res://Scenes/hud.tscn" id="3_jjvhh"]
-[ext_resource type="AudioStream" uid="uid://cq2l8xtlqkjy5" path="res://Assets/Audio/Background_Music.wav" id="4_jjvhh"]
 
 [node name="Main" type="Node2D" unique_id=615346271]
 script = ExtResource("1_bo1nx")
@@ -11,8 +10,3 @@ script = ExtResource("1_bo1nx")
 [node name="LevelRoot" parent="." unique_id=1642260232 instance=ExtResource("3_8gbba")]
 
 [node name="HUD" parent="." unique_id=369680277 instance=ExtResource("3_jjvhh")]
-
-[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=381025108]
-stream = ExtResource("4_jjvhh")
-volume_db = -15.509
-autoplay = true
