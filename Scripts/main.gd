@@ -7,23 +7,11 @@ var current_level_root = null
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
 	current_level_root = get_node("LevelRoot")
-
-	_load_level(level)
-
-#-----------------------#
-#      Pause Menu       #
-#-----------------------#
-
-func _process(delta: float) -> void:
-	if Input.is_action_just_pressed("pause"):
-		pass
-func pause_menu() -> void:
-	pass
 	
+	_load_level(level)
 #-----------------------#
 #   Level Managament    #
 #-----------------------#
-
 
 func _load_level(level_number: int) -> void:
 	if current_level_root:
