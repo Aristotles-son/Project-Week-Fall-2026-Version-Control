@@ -98,13 +98,13 @@ func Update_Hitbox_Offset() -> void:
 	var y := Hitbox_Offset.y
 	match Last_Direction:
 		Vector2.LEFT:
-			hitbox.position = Vector2(-x, y)
+			hitbox.position = Vector2(-x+10, y)
 		Vector2.RIGHT:
 			hitbox.position = Vector2(x, y)
 		Vector2.UP:
-			hitbox.position = Vector2(y, -x)
+			hitbox.position = Vector2(y+5, -x+5)
 		Vector2.DOWN:
-			hitbox.position = Vector2(-y, x)
+			hitbox.position = Vector2(-y+5, x-5)
 
 
 func _on_hitbox_body_entered(body: Node2D) -> void:
