@@ -10,7 +10,7 @@ var health: int = 100
 var strength: int = 10
 var target_in_range: bool = false
 
-var health_pickup_scene = preload("res://health_pickup.tscn")
+var health_pickup_scene = preload("res://Scenes/health_pickup.tscn")
 
 @onready var animated_sprite_2d: AnimatedSprite2D = $AnimatedSprite2D
 @onready var take_damage_sound: AudioStreamPlayer2D = $TakeDamage
